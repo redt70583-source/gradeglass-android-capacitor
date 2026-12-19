@@ -61,9 +61,9 @@ jobs:
           # Copy Nothing OS app icons into mipmap buckets
           for d in mipmap-mdpi mipmap-hdpi mipmap-xhdpi mipmap-xxhdpi mipmap-xxxhdpi; do
             mkdir -p "android/app/src/main/res/$d"
-            cp www/icon-192.png "android/app/src/main/res/$d/ic_launcher.png"
-            cp www/icon-192.png "android/app/src/main/res/$d/ic_launcher_round.png"
-            cp www/icon-192.png "android/app/src/main/res/$d/ic_launcher_foreground.png"
+            cp icon-192.png "android/app/src/main/res/$d/ic_launcher.png"
+            cp icon-192.png "android/app/src/main/res/$d/ic_launcher_round.png"
+            cp icon-192.png "android/app/src/main/res/$d/ic_launcher_foreground.png"
           done
 
       - name: Build Debug APK
