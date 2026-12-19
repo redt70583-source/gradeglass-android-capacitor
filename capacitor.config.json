@@ -1,7 +1,7 @@
 {
   "appId": "app.gradeglass.companion",
   "appName": "Gradeglass",
-  "webDir": ".",
+  "webDir": "www",
   "backgroundColor": "#000000",
   "server": {
     "androidScheme": "https"
